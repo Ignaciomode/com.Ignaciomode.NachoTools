@@ -1,0 +1,28 @@
+{
+    "name": "NachoTools.Editor.Mcp",
+    "rootNamespace": "",
+    "references": [
+        "NachoTools.Editor",
+        "MCPForUnity.Editor",
+        "MCPForUnity.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "NACHOTOOLS_UNITY_MCP"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.coplaydev.unity-mcp",
+            "expression": "0.0.0",
+            "define": "NACHOTOOLS_UNITY_MCP"
+        }
+    ],
+    "noEngineReferences": false
+}
